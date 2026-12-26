@@ -64,4 +64,15 @@ Dr. Mahantesh Matapathi
 
 Amruta Institute of Engineering Management and Science
 
+
+## Project Report
+
+The detailed project report is included in this repository: [NatyaSense_new.docx](https://github.com/brunogagana-gif/NatyaSense/blob/main/NatyaSense_new.docx)
+
+## Author
+
+**Gagana K** — B.E. CSE 2027, Amruta Institute of Engineering and Management Sciences
+- LinkedIn: https://www.linkedin.com/in/gagana-krish-583157333
+- Email: brunogagana@gmail.com
+
 Department of Computer Science and Engineering
